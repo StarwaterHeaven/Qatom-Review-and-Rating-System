@@ -27,7 +27,7 @@ file, so a re-run on the same two inputs gives the same scores.
 import json, os, re, sys
 from collections import defaultdict
 
-RUBRIC = "2.4"
+RUBRIC = "2.5"
 CHECKS_110 = ("wrapped_routes_closed", "sensitive_item_assurance", "expected_miss_ok_false")
 BUILD_CHECKS = [
     "desc_length", "desc_points_llms_txt", "names_no_individual_items", "brand_prefix_naming",
@@ -224,7 +224,7 @@ def main():
     dist = {g: sum(r["grade"] == g for r in out) for g in "ABCDF"}
     doc = {
         "rubric_version": RUBRIC,
-        "rubric": "rubric/rubric-v2.4.md",
+        "rubric": "rubric/rubric-v2.5.md",
         "stage": 1,
         "stage_note": "Stage 1 scores the listing as published. Stage 2 verifies by live call and is not yet run across the catalog.",
         "sweep_date": DATE,

@@ -2,6 +2,21 @@
 
 Rubric versions, corrections made on appeal, and changes to policy.
 
+## 26 November sweep, checklist 2.5 — published 1 December 2026
+
+- **113 items scored on checklist 2.5** (price clarity only, in effect since 25 October).
+  A 30 · B 24 · C 36 · D 22 · F 1. Every score is re-run from the public inputs in
+  `scores/inputs/2026-11-26-*` at build time. Approved by Hassan Khan, 1 December 2026.
+- **29 items new since 18 October** are scored for the first time; the 84 items scored on
+  18 October are re-scored on 2.5 from the 26 November read-back.
+- **Held back: #247, #250, #252, #253, #256, #262, #265, #266, #267, #268.** They were listed
+  after 4 November. The catalog read-back now gives their inputs as plain text, without field
+  descriptions, ranges or enums, so their Build part can only be scored as a floor. They are
+  published once a full schema read-back is available.
+- **#32 Centaur League: create a chess challenge:** the right input schema is back in the
+  read-back (the 4 November copy carried another item's schema). A 91.
+- **Scorer:** `tools/score_stage1.py` labels results 2.5. No other change to how scores are made.
+
 ## Scorekeepers — 18 October 2026
 
 - **Contributing is open.** Six ways to help, one path for each, in
