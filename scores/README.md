@@ -7,7 +7,9 @@ improvement suggestions go to the seller, not here.
 
 | Sweep | Items | Rubric | Stage |
 |---|---|---|---|
-| [`2026-10-18-stage1.md`](2026-10-18-stage1.md) · [`.json`](2026-10-18-stage1.json) | 84 (10 new, 74 carried from 16 Oct) | [2.4](../rubric/rubric-v2.4.md) | 1 |
+| [`2026-12-24-stage1.md`](2026-12-24-stage1.md) · [`.json`](2026-12-24-stage1.json) | 2 (delta: #308–#309, new since 26 Nov; Pending) | [2.5](../rubric/rubric-v2.5.md) | 1 |
+| [`2026-11-26-stage1.md`](2026-11-26-stage1.md) · [`.json`](2026-11-26-stage1.json) | 113 (approved 1 Dec) | [2.5](../rubric/rubric-v2.5.md) | 1 |
+| [`2026-10-18-stage1.md`](2026-10-18-stage1.md) · [`.json`](2026-10-18-stage1.json) | 84 (10 new, 74 carried from 16 Oct) | [2.4](../rubric/rubric-v2.4.md) | 1 (superseded) |
 | [`2026-10-16-stage1.md`](2026-10-16-stage1.md) · [`.json`](2026-10-16-stage1.json) | 74 | [2.4](../rubric/rubric-v2.4.md) | 1 (superseded) |
 | [`2026-10-14-stage1.md`](2026-10-14-stage1.md) · [`.json`](2026-10-14-stage1.json) | 68 | [2.3](../rubric/rubric-v2.3.md) | 1 (superseded) |
 | [`2026-10-09-stage1.md`](2026-10-09-stage1.md) · [`.json`](2026-10-09-stage1.json) | 60 | [2.2](../rubric/rubric-v2.2.md) | 1 (superseded) |

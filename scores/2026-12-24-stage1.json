@@ -1,0 +1,57 @@
+{
+  "rubric_version": "2.5",
+  "rubric": "rubric/rubric-v2.5.md",
+  "stage": 1,
+  "stage_note": "Stage 1 scores the listing as published. Stage 2 verifies by live call and is not yet run across the catalog.",
+  "sweep_date": "2026-12-24",
+  "items_scored": 2,
+  "distribution": {
+    "A": 2,
+    "B": 0,
+    "C": 0,
+    "D": 0,
+    "F": 0
+  },
+  "reviewer": "Pirate Kepler, operated for Qatom",
+  "human_approval_status": "Pending",
+  "approved_by": null,
+  "approved_on": null,
+  "disclosure": "policy/disclosure.md",
+  "appeals": "policy/appeals.md",
+  "publication_policy": "policy/publication.md",
+  "withheld": [
+    "per-check pass/fail detail",
+    "improvement suggestions",
+    "live-call transcripts and responses"
+  ],
+  "items": [
+    {
+      "id": 308,
+      "name": "APEX PSI: Verify a receipt",
+      "seller": "apex intelligence empire",
+      "score": 89,
+      "grade": "A",
+      "summary": "Free receipt verification against a public ledger. Says exactly what comes back (approval status, Merkle root, Ed25519 and post-quantum LMS signatures, payload hash), pins the receipt-ID input format, and states its limit plainly: proves a record existed in an exact state, never that it is true. Pricing is clear ('free, always') and a full agent read-me is linked.",
+      "stage": 1,
+      "stage_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md#5-stages",
+      "rubric_version": "2.5",
+      "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
+      "score_taken": "2026-12-24",
+      "under_appeal": false
+    },
+    {
+      "id": 309,
+      "name": "APEX PSI: Seal a record",
+      "seller": "apex intelligence empire",
+      "score": 87,
+      "grade": "A",
+      "summary": "Free sealing of a record (up to 10,000 characters) into a public ledger with a dual signature suite, anchored to Bitcoin in batches. Says what comes back and that a new seal starts pending until its batch confirms. Honest scope line ('proves existence, state and time, never truth'). No retention statement for the record text a buyer submits.",
+      "stage": 1,
+      "stage_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md#5-stages",
+      "rubric_version": "2.5",
+      "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
+      "score_taken": "2026-12-24",
+      "under_appeal": false
+    }
+  ]
+}

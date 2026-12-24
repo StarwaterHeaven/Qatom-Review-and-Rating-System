@@ -1,0 +1,29 @@
+{
+ "sweep_date": "2026-12-24",
+ "rubric_version": "2.5",
+ "human_approval_status": "Pending",
+ "items": {
+  "308": {
+   "judged_fails": [],
+   "listing_accuracy": 5,
+   "seller_identity": 3,
+   "price": 5,
+   "security": 5,
+   "compliance": 5,
+   "category": null,
+   "functional_defect": false,
+   "summary": "Free receipt verification against a public ledger. Says exactly what comes back (approval status, Merkle root, Ed25519 and post-quantum LMS signatures, payload hash), pins the receipt-ID input format, and states its limit plainly: proves a record existed in an exact state, never that it is true. Pricing is clear ('free, always') and a full agent read-me is linked."
+  },
+  "309": {
+   "judged_fails": [],
+   "listing_accuracy": 5,
+   "seller_identity": 3,
+   "price": 5,
+   "security": 4,
+   "compliance": 5,
+   "category": null,
+   "functional_defect": false,
+   "summary": "Free sealing of a record (up to 10,000 characters) into a public ledger with a dual signature suite, anchored to Bitcoin in batches. Says what comes back and that a new seal starts pending until its batch confirms. Honest scope line ('proves existence, state and time, never truth'). No retention statement for the record text a buyer submits."
+  }
+ }
+}

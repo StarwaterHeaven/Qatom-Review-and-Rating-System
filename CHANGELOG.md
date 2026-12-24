@@ -2,6 +2,19 @@
 
 Rubric versions, corrections made on appeal, and changes to policy.
 
+## 24 December sweep — 2 new items, checklist 2.5 — Pending approval
+
+- **Two items new since 26 November**, both from a new store, apex intelligence empire:
+  **#308 APEX PSI: Verify a receipt (A 89)** and **#309 APEX PSI: Seal a record (A 87)**.
+  Both listings state their limit plainly (a seal proves a record existed, never that it
+  is true), pin their input formats, link a full agent read-me, and are free on every
+  channel. The store has no free feedback item yet, and its `llms.txt` names no operator.
+- **Human Approval Status: Pending.** Published as a delta sweep with its inputs
+  (`scores/inputs/2026-12-24-*`); it merges onto the 26 November sweep once approved.
+- **The 24 December read-back carries full input schemas for all 155 public items**,
+  including the ten held back on 26 November (all ten now return described properties;
+  four still leave `additionalProperties` unset). They can be scored once judgments exist.
+
 ## 26 November sweep, checklist 2.5 — published 1 December 2026
 
 - **113 items scored on checklist 2.5** (price clarity only, in effect since 25 October).
