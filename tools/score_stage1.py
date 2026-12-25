@@ -175,7 +175,6 @@ def main():
         if c110["sensitive_item_assurance"] == "fail":
             security = min(security, 3 if j.get("sensitive_missing", 1) <= 2 else 2)
         defect = bool(j.get("functional_defect")) or c110["expected_miss_ok_false"] == "fail"
-
         dims = {
             "Build": build, "Storefront": store, "Listing accuracy": j["listing_accuracy"],
             "Seller identity": identity, "Price sanity": price_score, "Security": security,
@@ -191,8 +190,11 @@ def main():
         }
         if defect and grade == "A":
             rec["grade"] = "B"
-        if defect:
+            # Only record the cap when it actually bit: a B or lower item is not "capped at B",
+            # and saying so on the public page would be a false statement about the scoring.
             rec["grade_cap"] = "B: functional defect observed in a live call"
+        if defect:
+            rec["functional_defect"] = True
         # A judgment can name the partner where the catalog shows no seller name.
         partner = j.get("partner_name") or (seller if seller in PARTNERS else None)
         note = partner_note(partner) if partner else None

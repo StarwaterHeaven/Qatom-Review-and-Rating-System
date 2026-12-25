@@ -2,6 +2,27 @@
 
 Rubric versions, corrections made on appeal, and changes to policy.
 
+## 25 December — free-item live sweep and the #207 re-score — Pending approval
+
+- **Live (stage 2) calls now run across the free catalog.** Ten of the 29 free public items
+  were called once each through the ordinary purchase rail on 25 December; nineteen were held
+  because the call would change state at the seller (a move, a seal, a certificate, a message
+  into a seller's inbox) or needs a real identifier the tester cannot invent. Nine of the ten
+  delivered; **#308 APEX PSI: Verify a receipt** correctly returned a structured not-found for
+  a hash that was never sealed, which is the expected-miss behaviour the guide asks for.
+- **#207 Radar Match — puntaje de oportunidades (UNI), re-scored on live-call evidence: B 81,
+  stage 2, functional defect.** The listing is unchanged since 26 November, but the call was
+  not delivered: Qatom's rail recorded the purchase and the seller's endpoint answered 404,
+  so no buyer gets a result. Nothing was charged (the item is free). The score is unchanged
+  because a functional defect caps the grade at B and the item is already B; the defect is
+  stated in the public summary and the grade is not described as capped, because the cap did
+  not bite.
+- **Scorer fix (method, not scores).** `tools/score_stage1.py` recorded "grade capped at B"
+  on any item with a functional defect, including items already at B or below, which would
+  have published a false statement about the scoring. The cap marker is now recorded only
+  when the cap actually changes the grade.
+- **Human Approval Status: Pending.**
+
 ## 25 December delta — re-score of 4 items, checklist 2.5 — Pending approval
 
 - **#306 TinyAgent Automation Run and #307 TinyMonitor Page Check (Dobox, live demos
