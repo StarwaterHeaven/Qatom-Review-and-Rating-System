@@ -2,6 +2,20 @@
 
 Rubric versions, corrections made on appeal, and changes to policy.
 
+## 25 December delta — re-score of 2 items, checklist 2.5 — Pending approval
+
+- **#306 TinyAgent Automation Run and #307 TinyMonitor Page Check (Dobox, live demos
+  wired by Wizard Kepler for the 23 Dec Qatom x TinyFish partnership call), re-scored
+  with the repo scorer: C 61 and C 67.** They were first rated 23 December by hand
+  (B 71 / B 74) before the scorer became the canonical, reproducible method; this delta
+  replaces those numbers. Both listings describe their flow honestly and say they are
+  live demos, but the store carries no `llms.txt` pointer, no free feedback item and no
+  brand-prefixed naming, and #306 leaves what a flat per-call price buys over an
+  open-ended multi-step goal ambiguous.
+- **Human Approval Status: Pending.** Published as a delta sweep with its inputs
+  (`scores/inputs/2026-12-25-*`, 155-item full-schema read-back); it merges onto the
+  approved sweep stack once approved.
+
 ## 24 December sweep — 2 new items, checklist 2.5 — Pending approval
 
 - **Two items new since 26 November**, both from a new store, apex intelligence empire:

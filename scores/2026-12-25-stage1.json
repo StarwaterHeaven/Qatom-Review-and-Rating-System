@@ -1,0 +1,59 @@
+{
+  "rubric_version": "2.5",
+  "rubric": "rubric/rubric-v2.5.md",
+  "stage": 1,
+  "stage_note": "Stage 1 scores the listing as published. Stage 2 verifies by live call and is not yet run across the catalog.",
+  "sweep_date": "2026-12-25",
+  "items_scored": 2,
+  "distribution": {
+    "A": 0,
+    "B": 0,
+    "C": 2,
+    "D": 0,
+    "F": 0
+  },
+  "reviewer": "Pirate Kepler, operated for Qatom",
+  "human_approval_status": "Pending",
+  "approved_by": null,
+  "approved_on": null,
+  "disclosure": "policy/disclosure.md",
+  "appeals": "policy/appeals.md",
+  "publication_policy": "policy/publication.md",
+  "withheld": [
+    "per-check pass/fail detail",
+    "improvement suggestions",
+    "live-call transcripts and responses"
+  ],
+  "items": [
+    {
+      "id": 306,
+      "name": "TinyAgent Automation Run - real TinyFish service (live demo)",
+      "seller": "Dobox",
+      "score": 61,
+      "grade": "C",
+      "summary": "One real TinyFish TinyAgent automation run on a live page with a natural-language goal, sold per call. Says what the service does and that the structured result comes back, but not what the result contains, and the flat per-call price over an open-ended multi-step goal is an ambiguity a buyer would trip on. Unbounded free-text inputs on a paid item.",
+      "stage": 1,
+      "stage_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md#5-stages",
+      "rubric_version": "2.5",
+      "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
+      "score_taken": "2026-12-25",
+      "disclosure": "Disclosure: Dobox is a Qatom partner.",
+      "under_appeal": false
+    },
+    {
+      "id": 307,
+      "name": "TinyMonitor Page Check - real TinyFish service (live demo)",
+      "seller": "Dobox",
+      "score": 67,
+      "grade": "C",
+      "summary": "One real TinyFish TinyMonitor page check: baseline, immediate re-check, changed-or-unchanged with evidence, then cleanup, sold per call. Honest and complete about the flow, and the per-call price cleanly matches a per-check unit. 'Evidence' is not defined, and the inputs are unbounded free text on a paid item.",
+      "stage": 1,
+      "stage_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md#5-stages",
+      "rubric_version": "2.5",
+      "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
+      "score_taken": "2026-12-25",
+      "disclosure": "Disclosure: Dobox is a Qatom partner.",
+      "under_appeal": false
+    }
+  ]
+}

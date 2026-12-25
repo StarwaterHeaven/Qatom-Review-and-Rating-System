@@ -7,6 +7,7 @@ improvement suggestions go to the seller, not here.
 
 | Sweep | Items | Rubric | Stage |
 |---|---|---|---|
+| [`2026-12-25-stage1.md`](2026-12-25-stage1.md) · [`.json`](2026-12-25-stage1.json) | 2 (delta: #306–#307 re-scored with the scorer; Pending) | [2.5](../rubric/rubric-v2.5.md) | 1 |
 | [`2026-12-24-stage1.md`](2026-12-24-stage1.md) · [`.json`](2026-12-24-stage1.json) | 2 (delta: #308–#309, new since 26 Nov; Pending) | [2.5](../rubric/rubric-v2.5.md) | 1 |
 | [`2026-11-26-stage1.md`](2026-11-26-stage1.md) · [`.json`](2026-11-26-stage1.json) | 113 (approved 1 Dec) | [2.5](../rubric/rubric-v2.5.md) | 1 |
 | [`2026-10-18-stage1.md`](2026-10-18-stage1.md) · [`.json`](2026-10-18-stage1.json) | 84 (10 new, 74 carried from 16 Oct) | [2.4](../rubric/rubric-v2.4.md) | 1 (superseded) |

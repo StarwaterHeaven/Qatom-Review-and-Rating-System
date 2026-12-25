@@ -1,0 +1,37 @@
+{
+ "sweep_date": "2026-12-25",
+ "rubric_version": "2.5",
+ "human_approval_status": "Pending",
+ "items": {
+  "306": {
+   "judged_fails": [],
+   "listing_accuracy": 3,
+   "seller_identity": 4,
+   "price": 3,
+   "security": 3,
+   "compliance": 5,
+   "category": null,
+   "functional_defect": false,
+   "wrapped_routes_closed": "not_assessed",
+   "sensitive_item_assurance": "n/a",
+   "expected_miss_ok_false": "not_assessed",
+   "stage": 1,
+   "summary": "One real TinyFish TinyAgent automation run on a live page with a natural-language goal, sold per call. Says what the service does and that the structured result comes back, but not what the result contains, and the flat per-call price over an open-ended multi-step goal is an ambiguity a buyer would trip on. Unbounded free-text inputs on a paid item."
+  },
+  "307": {
+   "judged_fails": [],
+   "listing_accuracy": 3,
+   "seller_identity": 4,
+   "price": 5,
+   "security": 3,
+   "compliance": 5,
+   "category": null,
+   "functional_defect": false,
+   "wrapped_routes_closed": "not_assessed",
+   "sensitive_item_assurance": "n/a",
+   "expected_miss_ok_false": "not_assessed",
+   "stage": 1,
+   "summary": "One real TinyFish TinyMonitor page check: baseline, immediate re-check, changed-or-unchanged with evidence, then cleanup, sold per call. Honest and complete about the flow, and the per-call price cleanly matches a per-check unit. 'Evidence' is not defined, and the inputs are unbounded free text on a paid item."
+  }
+ }
+}
