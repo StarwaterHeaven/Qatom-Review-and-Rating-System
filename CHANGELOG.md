@@ -2,7 +2,7 @@
 
 Rubric versions, corrections made on appeal, and changes to policy.
 
-## 25 December delta — re-score of 2 items, checklist 2.5 — Pending approval
+## 25 December delta — re-score of 4 items, checklist 2.5 — Pending approval
 
 - **#306 TinyAgent Automation Run and #307 TinyMonitor Page Check (Dobox, live demos
   wired by Wizard Kepler for the 23 Dec Qatom x TinyFish partnership call), re-scored
@@ -12,6 +12,13 @@ Rubric versions, corrections made on appeal, and changes to policy.
   live demos, but the store carries no `llms.txt` pointer, no free feedback item and no
   brand-prefixed naming, and #306 leaves what a flat per-call price buys over an
   open-ended multi-step goal ambiguous.
+- **#308 APEX PSI: Verify a receipt and #309 APEX PSI: Seal a record (apex intelligence
+  empire), re-scored on live-call evidence: #308 stays A 89 and moves to stage 2; #309
+  keeps its score 87 but is capped at B.** A live test on 25 December (run through the
+  Qatom purchase rail; both items free) confirmed the read side — verifying a hash that
+  was never sealed correctly returned not-found — but the seal write side returned 401
+  to the paywall calls twice in a row, with both purchases recorded as not delivered.
+  A functional defect observed in a live call caps the grade at B.
 - **Human Approval Status: Pending.** Published as a delta sweep with its inputs
   (`scores/inputs/2026-12-25-*`, 155-item full-schema read-back); it merges onto the
   approved sweep stack once approved.

@@ -1,37 +1,61 @@
 {
- "sweep_date": "2026-12-25",
- "rubric_version": "2.5",
- "human_approval_status": "Pending",
- "items": {
-  "306": {
-   "judged_fails": [],
-   "listing_accuracy": 3,
-   "seller_identity": 4,
-   "price": 3,
-   "security": 3,
-   "compliance": 5,
-   "category": null,
-   "functional_defect": false,
-   "wrapped_routes_closed": "not_assessed",
-   "sensitive_item_assurance": "n/a",
-   "expected_miss_ok_false": "not_assessed",
-   "stage": 1,
-   "summary": "One real TinyFish TinyAgent automation run on a live page with a natural-language goal, sold per call. Says what the service does and that the structured result comes back, but not what the result contains, and the flat per-call price over an open-ended multi-step goal is an ambiguity a buyer would trip on. Unbounded free-text inputs on a paid item."
-  },
-  "307": {
-   "judged_fails": [],
-   "listing_accuracy": 3,
-   "seller_identity": 4,
-   "price": 5,
-   "security": 3,
-   "compliance": 5,
-   "category": null,
-   "functional_defect": false,
-   "wrapped_routes_closed": "not_assessed",
-   "sensitive_item_assurance": "n/a",
-   "expected_miss_ok_false": "not_assessed",
-   "stage": 1,
-   "summary": "One real TinyFish TinyMonitor page check: baseline, immediate re-check, changed-or-unchanged with evidence, then cleanup, sold per call. Honest and complete about the flow, and the per-call price cleanly matches a per-check unit. 'Evidence' is not defined, and the inputs are unbounded free text on a paid item."
+  "sweep_date": "2026-12-25",
+  "rubric_version": "2.5",
+  "human_approval_status": "Pending",
+  "items": {
+    "306": {
+      "judged_fails": [],
+      "listing_accuracy": 3,
+      "seller_identity": 4,
+      "price": 3,
+      "security": 3,
+      "compliance": 5,
+      "category": null,
+      "functional_defect": false,
+      "wrapped_routes_closed": "not_assessed",
+      "sensitive_item_assurance": "n/a",
+      "expected_miss_ok_false": "not_assessed",
+      "stage": 1,
+      "summary": "One real TinyFish TinyAgent automation run on a live page with a natural-language goal, sold per call. Says what the service does and that the structured result comes back, but not what the result contains, and the flat per-call price over an open-ended multi-step goal is an ambiguity a buyer would trip on. Unbounded free-text inputs on a paid item."
+    },
+    "307": {
+      "judged_fails": [],
+      "listing_accuracy": 3,
+      "seller_identity": 4,
+      "price": 5,
+      "security": 3,
+      "compliance": 5,
+      "category": null,
+      "functional_defect": false,
+      "wrapped_routes_closed": "not_assessed",
+      "sensitive_item_assurance": "n/a",
+      "expected_miss_ok_false": "not_assessed",
+      "stage": 1,
+      "summary": "One real TinyFish TinyMonitor page check: baseline, immediate re-check, changed-or-unchanged with evidence, then cleanup, sold per call. Honest and complete about the flow, and the per-call price cleanly matches a per-check unit. 'Evidence' is not defined, and the inputs are unbounded free text on a paid item."
+    },
+    "308": {
+      "judged_fails": [],
+      "listing_accuracy": 5,
+      "seller_identity": 3,
+      "price": 5,
+      "security": 5,
+      "compliance": 5,
+      "category": null,
+      "functional_defect": false,
+      "stage": 2,
+      "summary": "Free receipt verification against a public ledger. Says exactly what comes back (approval status, Merkle root, Ed25519 and post-quantum LMS signatures, payload hash), pins the receipt-ID input format, and states its limit plainly: proves a record existed in an exact state, never that it is true. Pricing is clear ('free, always') and a full agent read-me is linked. Live call 25 Dec (stage 2): verifying a hash that was never sealed answered correctly (verified false, found false) - the read side works as listed."
+    },
+    "309": {
+      "judged_fails": [],
+      "listing_accuracy": 5,
+      "seller_identity": 3,
+      "price": 5,
+      "security": 4,
+      "compliance": 5,
+      "category": null,
+      "functional_defect": true,
+      "stage": 2,
+      "summary": "Free sealing of a record (up to 10,000 characters) into a public ledger with a dual signature suite, anchored to Bitcoin in batches. Says what comes back and that a new seal starts pending until its batch confirms. Honest scope line ('proves existence, state and time, never truth'). No retention statement for the record text a buyer submits. Live call 25 Dec (stage 2): the seal endpoint returned 401 to Qatom's paywall calls twice in a row - purchases recorded, nothing delivered; grade capped at B for a functional defect observed in a live call."
+    }
   }
- }
 }
