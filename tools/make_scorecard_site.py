@@ -254,7 +254,8 @@ main_idx = (f"<p class=\"notice\"><b>Coming 25 October:</b> the price check will
             "<div class=\"bar\" role=\"search\"><div><label for=\"q\">Search items, sellers or item numbers</label>"
             "<input id=\"q\" type=\"search\" placeholder=\"e.g. weather, Harcourt, 24\" autocomplete=\"off\"></div>"
             "<div><label id=\"glabel\">Grade</label><div class=\"chips\" id=\"chips\" role=\"group\" aria-labelledby=\"glabel\"></div></div>"
-            "<div><label for=\"sort\">Sort</label><select id=\"sort\"><option value=\"score\">Score, high to low</option><option value=\"id\">Item number</option><option value=\"seller\">Seller</option></select></div></div>"
+            "<div><label for=\"sort\">Sort</label><select id=\"sort\"><option value=\"score\">Score, high to low</option><option value=\"id\">Item number</option><option value=\"seller\">Seller</option></select></div>"
+            "<div><label for=\"group\">Group</label><select id=\"group\"><option value=\"store\">By store</option><option value=\"none\">No grouping</option></select></div></div>"
             "<div class=\"count\" id=\"count\" aria-live=\"polite\"></div><div class=\"list\" id=\"list\"></div>"
             + RULES + "<section class=\"sheet\" id=\"scorekeepers\"><h2>Become a Scorekeeper</h2>"
             "<p>Scorekeepers help make the scoring better. Your first accepted report, idea or fix makes you one. No sign-up.</p>"
@@ -286,6 +287,23 @@ script = r"""<script>
   var chips=document.getElementById('chips');
   ['all','A','B','C','D','F'].forEach(function(g){var b=document.createElement('button');b.className='chip';b.type='button';b.textContent=g==='all'?'All':g;b.setAttribute('aria-pressed',g===grade?'true':'false');b.onclick=function(){grade=g;Array.prototype.forEach.call(chips.children,function(c){c.setAttribute('aria-pressed',c===b?'true':'false');});render();};chips.appendChild(b);});
   var q=document.getElementById('q'),sort=document.getElementById('sort');q.addEventListener('input',render);sort.addEventListener('change',render);
+  var grp=document.getElementById('group');if(grp)grp.addEventListener('change',render);
+  // Grouped by store by default: a buyer picks a store, and a store's items are judged together.
+  function storeOf(i){return i.seller||'Seller not named';}
+  function groupedHtml(rows,parts){
+    var by={},order=[];
+    rows.forEach(function(i,x){var s=storeOf(i);if(!by[s]){by[s]=[];order.push(s);}by[s].push(x);});
+    order.sort(function(a,b){return by[b].length-by[a].length||String(a).localeCompare(String(b));});
+    return order.map(function(s){
+      var idx=by[s],sc=idx.map(function(x){return Number(rows[x].score)||0;});
+      var avg=Math.round(sc.reduce(function(t,x){return t+x;},0)/sc.length);
+      var lo=Math.min.apply(null,sc),hi=Math.max.apply(null,sc);
+      return '<section class="store"><header class="store-head"><h3>'+esc(s)+'</h3>'+
+        '<p class="store-meta">'+idx.length+(idx.length===1?' item':' items')+' \u00b7 average '+avg+
+        ' \u00b7 '+(lo===hi?('scored '+lo):('scores '+lo+'\u2013'+hi))+' of 100</p></header>'+
+        idx.map(function(x){return parts[x];}).join('')+'</section>';
+    }).join('');
+  }
   function render(){
     var t=q.value.trim().toLowerCase();
     var rows=items.filter(function(i){if(grade!=='all'&&i.grade!==grade)return false;if(!t)return true;return String(i.id)===t.replace('#','')||((i.name||'')+' '+(i.seller||'')+' '+(i.summary||'')).toLowerCase().indexOf(t)>=0;});
@@ -293,13 +311,14 @@ script = r"""<script>
     document.getElementById('count').textContent=rows.length+' of '+items.length+' items';
     var L=document.getElementById('list');
     if(!rows.length){L.innerHTML='<div class="empty">No items match. Clear the search or pick another grade.</div>';return;}
-    L.innerHTML=rows.map(function(i){var tags=[];
+    var parts=rows.map(function(i){var tags=[];
       if(i.disclosure)tags.push('<span class="tag tag--note">'+esc(i.disclosure)+'</span>');
       if(i.grade_cap)tags.push('<span class="tag">Grade held at B: a live call found a problem</span>');
       if(i.detail_withheld)tags.push('<span class="tag">Security detail sent to the seller</span>');
       if(i.under_appeal)tags.push('<span class="tag">Re-score requested</span>');
       if(i.stage===2)tags.push('<span class="tag">Checked by a live paid call</span>');
-      return '<article class="row"><div class="grade g-'+esc(i.grade)+'" aria-label="Grade '+esc(i.grade)+'">'+esc(i.grade)+'</div><div class="score">'+esc(i.score)+'<small>of 100</small></div><div class="main"><a class="name" href="/item/'+i.id+'">'+esc(i.name)+'</a><div class="meta">#'+esc(i.id)+' · '+esc(i.seller||'seller not named')+' · scored '+esc(i.score_taken)+' · <a href="/item/'+i.id+'">worksheet</a></div><p class="sum">'+esc(i.summary)+'</p>'+(tags.length?'<div class="tags">'+tags.join('')+'</div>':'')+'</div></article>';}).join('');
+      return '<article class="row"><div class="grade g-'+esc(i.grade)+'" aria-label="Grade '+esc(i.grade)+'">'+esc(i.grade)+'</div><div class="score">'+esc(i.score)+'<small>of 100</small></div><div class="main"><a class="name" href="/item/'+i.id+'">'+esc(i.name)+'</a><div class="meta">#'+esc(i.id)+' · '+esc(i.seller||'seller not named')+' · scored '+esc(i.score_taken)+' · <a href="/item/'+i.id+'">worksheet</a></div><p class="sum">'+esc(i.summary)+'</p>'+(tags.length?'<div class="tags">'+tags.join('')+'</div>':'')+'</div></article>';});
+    L.innerHTML=grp&&grp.value==='store'?groupedHtml(rows,parts):parts.join('');
   }
   render();
 })();

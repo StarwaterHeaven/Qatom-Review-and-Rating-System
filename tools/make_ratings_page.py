@@ -156,6 +156,10 @@ main{padding-block:clamp(32px,5vw,56px) clamp(48px,7vw,88px)}
 footer{border-top:1px solid var(--line);padding-block:24px 40px;font:400 13px/1.6 var(--f-mono);color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 @media (prefers-reduced-motion:no-preference){.chip{transition:background .15s,color .15s,border-color .15s}}
+.store{margin:0 0 34px}
+.store-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px;margin-bottom:10px}
+.store-head h3{margin:0;font-size:1.05rem;letter-spacing:.01em}
+.store-meta{margin:0;color:var(--muted);font-size:.86rem}
 </style>
 <header class="hero">
   <div class="wrap">
@@ -177,6 +181,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
       <div><label id="glabel">Grade</label><div class="chips" id="chips" role="group" aria-labelledby="glabel"></div></div>
       <div><label for="sort">Sort</label>
         <select id="sort"><option value="score">Score, high to low</option><option value="id">Item number</option><option value="seller">Seller</option></select></div>
+      <div><label for="group">Group</label>
+        <select id="group"><option value="store">By store</option><option value="none">No grouping</option></select></div>
     </div>
     <div class="count" id="count" aria-live="polite"></div>
     <div class="list" id="list"></div>
@@ -213,6 +219,24 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   });
   var q=document.getElementById('q'), sort=document.getElementById('sort');
   q.addEventListener('input',render); sort.addEventListener('change',render);
+  var grp=document.getElementById('group'); if(grp) grp.addEventListener('change',render);
+  // Items are listed by store by default: one section per seller account, because a buyer is
+  // choosing a store, and a store's items are scored against the same seller's other listings.
+  function storeOf(i){ return i.seller || 'Seller not named'; }
+  function groupedHtml(rows,parts){
+    var by={},order=[];
+    rows.forEach(function(i,x){var s=storeOf(i);if(!by[s]){by[s]=[];order.push(s);}by[s].push(x);});
+    order.sort(function(a,b){return by[b].length-by[a].length||String(a).localeCompare(String(b));});
+    return order.map(function(s){
+      var idx=by[s],sc=idx.map(function(x){return Number(rows[x].score)||0;});
+      var avg=Math.round(sc.reduce(function(t,x){return t+x;},0)/sc.length);
+      var lo=Math.min.apply(null,sc),hi=Math.max.apply(null,sc);
+      return '<section class="store"><header class="store-head"><h3>'+esc(s)+'</h3>'+
+        '<p class="store-meta">'+idx.length+(idx.length===1?' item':' items')+' · average '+avg+
+        ' · '+(lo===hi?('scored '+lo):('scores '+lo+'–'+hi))+' of 100</p></header>'+
+        idx.map(function(x){return parts[x];}).join('')+'</section>';
+    }).join('');
+  }
   function render(){
     var t=q.value.trim().toLowerCase();
     var rows=items.filter(function(i){
@@ -225,7 +249,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
     document.getElementById('count').textContent = rows.length+' of '+items.length+' items';
     var L=document.getElementById('list');
     if(!rows.length){L.innerHTML='<div class="empty">No items match. Clear the search or pick another grade.</div>';return;}
-    L.innerHTML=rows.map(function(i){
+    var parts=rows.map(function(i){
       var tags=[];
       if(i.disclosure) tags.push('<span class="tag tag--note">'+esc(i.disclosure)+'</span>');
       if(i.grade_cap) tags.push('<span class="tag">Grade capped at B: functional defect seen in a live call</span>');
@@ -236,7 +260,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
         '<div class="main"><div class="name">'+esc(i.name)+'</div>'+
         '<div class="meta">#'+esc(i.id)+' · '+esc(i.seller||'seller not set')+' · '+lnk(i.stage_url,'stage '+i.stage)+' · '+lnk(i.rubric_url,'rubric '+i.rubric_version)+' · '+esc(i.score_taken)+'</div>'+
         '<p class="sum">'+esc(i.summary)+'</p>'+(tags.length?'<div class="tags">'+tags.join('')+'</div>':'')+'</div></article>';
-    }).join('');
+    });
+    L.innerHTML = grp && grp.value==='store' ? groupedHtml(rows,parts) : parts.join('');
   }
   render();
 })();
