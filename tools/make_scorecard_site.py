@@ -298,10 +298,14 @@ script = r"""<script>
       var idx=by[s],sc=idx.map(function(x){return Number(rows[x].score)||0;});
       var avg=Math.round(sc.reduce(function(t,x){return t+x;},0)/sc.length);
       var lo=Math.min.apply(null,sc),hi=Math.max.apply(null,sc);
-      return '<section class="store"><header class="store-head"><h3>'+esc(s)+'</h3>'+
+      var g={},gs='';
+      idx.forEach(function(x){var k=rows[x].grade||'?';g[k]=(g[k]||0)+1;});
+      ['A','B','C','D','F'].forEach(function(k){if(g[k])gs+='<span class="gchip">'+k+' '+g[k]+'</span>';});
+      return '<details class="store"><summary class="store-head"><div class="store-id"><h3>'+esc(s)+'</h3>'+
         '<p class="store-meta">'+idx.length+(idx.length===1?' item':' items')+' \u00b7 average '+avg+
-        ' \u00b7 '+(lo===hi?('scored '+lo):('scores '+lo+'\u2013'+hi))+' of 100</p></header>'+
-        idx.map(function(x){return parts[x];}).join('')+'</section>';
+        ' \u00b7 '+(lo===hi?('scored '+lo):('scores '+lo+'\u2013'+hi))+' of 100</p></div>'+
+        '<div class="store-grades">'+gs+'</div></summary>'+
+        '<div class="store-items">'+idx.map(function(x){return parts[x];}).join('')+'</div></details>';
     }).join('');
   }
   function render(){

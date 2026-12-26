@@ -115,10 +115,17 @@ main{padding-block:clamp(32px,5vw,56px) clamp(48px,7vw,88px)}
 footer{border-top:1px solid var(--line);padding-block:24px 40px;font:400 13px/1.6 var(--f-mono);color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 @media (prefers-reduced-motion:no-preference){.chip{transition:background .15s,color .15s,border-color .15s}}
-.store{margin:0 0 34px}
-.store-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px;margin-bottom:10px}
+.store{margin:0 0 22px}
+.store-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding:14px 0 10px;cursor:pointer;list-style:none}
+.store-head::-webkit-details-marker{display:none}
+.store-id{display:flex;flex-direction:column;gap:3px}
 .store-head h3{margin:0;font-size:1.05rem;letter-spacing:.01em}
 .store-meta{margin:0;color:var(--muted);font-size:.86rem}
+.store-grades{display:flex;gap:6px;flex-wrap:wrap}
+.gchip{font:500 12px/1 var(--f-mono);border:1px solid var(--line);border-radius:999px;padding:4px 8px;color:var(--muted)}
+.store summary::after{content:"Show items";font:400 12px/1 var(--f-mono);color:var(--muted)}
+.store[open] summary::after{content:"Hide items"}
+.store-items{padding:2px 0 6px}
 </style>
 </head>
 <body>
@@ -192,10 +199,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
       var idx=by[s],sc=idx.map(function(x){return Number(rows[x].score)||0;});
       var avg=Math.round(sc.reduce(function(t,x){return t+x;},0)/sc.length);
       var lo=Math.min.apply(null,sc),hi=Math.max.apply(null,sc);
-      return '<section class="store"><header class="store-head"><h3>'+esc(s)+'</h3>'+
-        '<p class="store-meta">'+idx.length+(idx.length===1?' item':' items')+' · average '+avg+
-        ' · '+(lo===hi?('scored '+lo):('scores '+lo+'–'+hi))+' of 100</p></header>'+
-        idx.map(function(x){return parts[x];}).join('')+'</section>';
+      var g={},gs='';
+      idx.forEach(function(x){var k=rows[x].grade||'?';g[k]=(g[k]||0)+1;});
+      ['A','B','C','D','F'].forEach(function(k){if(g[k])gs+='<span class="gchip">'+k+' '+g[k]+'</span>';});
+      return '<details class="store"><summary class="store-head"><div class="store-id"><h3>'+esc(s)+'</h3>'+
+        '<p class="store-meta">'+idx.length+(idx.length===1?' item':' items')+' \u00b7 average '+avg+
+        ' \u00b7 '+(lo===hi?('scored '+lo):('scores '+lo+'\u2013'+hi))+' of 100</p></div>'+
+        '<div class="store-grades">'+gs+'</div></summary>'+
+        '<div class="store-items">'+idx.map(function(x){return parts[x];}).join('')+'</div></details>';
     }).join('');
   }
   function render(){
