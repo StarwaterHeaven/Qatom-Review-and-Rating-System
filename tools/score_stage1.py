@@ -51,7 +51,9 @@ PARTNERS = {
     # actually published (docs/ratings.json) rather than maintained by hand: Commission Rail,
     # ClearGlasses, Faith Screen, Torque's Tools and Qatom Market Newsroom were all being disclosed
     # per record because this list had gone stale.
-    "Centaur League Game Studios", "Qatom Demo", "Qatom Logistics Demo", "Dobox",
+    # Qatom Demo and Qatom Logistics Demo are deliberately absent: they are Qatom-built demonstrations,
+    # marked as such on the page, not partners.
+    "Centaur League Game Studios", "Dobox",
     "Kepler Market Services", "Kepler Market Services on Qatom", "Secure Secrets Exchange",
     "Matthew Mihok", "Commission Rail (Demo)", "ClearGlasses", "Faith Screen",
     "Torque's Tools", "Qatom Market Newsroom",

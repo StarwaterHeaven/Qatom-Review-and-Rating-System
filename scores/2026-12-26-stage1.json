@@ -916,7 +916,6 @@
       "rubric_version": "2.5",
       "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
       "score_taken": "2026-11-26",
-      "disclosure": "Disclosure: Qatom Logistics Demo is a Qatom partner.",
       "under_appeal": false
     },
     {
@@ -931,7 +930,6 @@
       "rubric_version": "2.5",
       "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
       "score_taken": "2026-11-26",
-      "disclosure": "Disclosure: Qatom Logistics Demo is a Qatom partner.",
       "under_appeal": false
     },
     {
@@ -946,7 +944,6 @@
       "rubric_version": "2.5",
       "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
       "score_taken": "2026-11-26",
-      "disclosure": "Disclosure: Qatom Logistics Demo is a Qatom partner.",
       "under_appeal": false
     },
     {
@@ -975,7 +972,6 @@
       "rubric_version": "2.5",
       "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
       "score_taken": "2026-11-26",
-      "disclosure": "Disclosure: Qatom Demo is a Qatom partner.",
       "under_appeal": false
     },
     {
@@ -990,7 +986,6 @@
       "rubric_version": "2.5",
       "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
       "score_taken": "2026-11-26",
-      "disclosure": "Disclosure: Qatom Demo is a Qatom partner.",
       "under_appeal": false
     },
     {
@@ -1005,7 +1000,6 @@
       "rubric_version": "2.5",
       "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
       "score_taken": "2026-11-26",
-      "disclosure": "Disclosure: Qatom Demo is a Qatom partner.",
       "under_appeal": false
     },
     {
@@ -2289,6 +2283,50 @@
       "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
       "score_taken": "2026-12-24",
       "under_appeal": false
+    }
+  ],
+  "editorial_corrections": [
+    {
+      "id": "181",
+      "field": "disclosure",
+      "was": "Disclosure: Qatom Logistics Demo is a Qatom partner.",
+      "now": null,
+      "reason": "Qatom Demo and Qatom Logistics Demo are Qatom-built demonstrations, not partners; the page marks them as demos instead."
+    },
+    {
+      "id": "182",
+      "field": "disclosure",
+      "was": "Disclosure: Qatom Logistics Demo is a Qatom partner.",
+      "now": null,
+      "reason": "Qatom Demo and Qatom Logistics Demo are Qatom-built demonstrations, not partners; the page marks them as demos instead."
+    },
+    {
+      "id": "183",
+      "field": "disclosure",
+      "was": "Disclosure: Qatom Logistics Demo is a Qatom partner.",
+      "now": null,
+      "reason": "Qatom Demo and Qatom Logistics Demo are Qatom-built demonstrations, not partners; the page marks them as demos instead."
+    },
+    {
+      "id": "188",
+      "field": "disclosure",
+      "was": "Disclosure: Qatom Demo is a Qatom partner.",
+      "now": null,
+      "reason": "Qatom Demo and Qatom Logistics Demo are Qatom-built demonstrations, not partners; the page marks them as demos instead."
+    },
+    {
+      "id": "189",
+      "field": "disclosure",
+      "was": "Disclosure: Qatom Demo is a Qatom partner.",
+      "now": null,
+      "reason": "Qatom Demo and Qatom Logistics Demo are Qatom-built demonstrations, not partners; the page marks them as demos instead."
+    },
+    {
+      "id": "191",
+      "field": "disclosure",
+      "was": "Disclosure: Qatom Demo is a Qatom partner.",
+      "now": null,
+      "reason": "Qatom Demo and Qatom Logistics Demo are Qatom-built demonstrations, not partners; the page marks them as demos instead."
     }
   ]
 }
