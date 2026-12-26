@@ -870,7 +870,8 @@
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
    "disclosure": "Disclosure: Qatom Logistics Demo is a Qatom partner.",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 182,
@@ -885,7 +886,8 @@
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
    "disclosure": "Disclosure: Qatom Logistics Demo is a Qatom partner.",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 183,
@@ -900,7 +902,8 @@
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
    "disclosure": "Disclosure: Qatom Logistics Demo is a Qatom partner.",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 184,
@@ -929,7 +932,8 @@
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
    "disclosure": "Disclosure: Qatom Demo is a Qatom partner.",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 189,
@@ -944,7 +948,8 @@
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
    "disclosure": "Disclosure: Qatom Demo is a Qatom partner.",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 191,
@@ -959,7 +964,8 @@
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
    "disclosure": "Disclosure: Qatom Demo is a Qatom partner.",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 192,
@@ -1235,7 +1241,8 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-12-26",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 218,
@@ -1249,7 +1256,8 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-12-26",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 219,
@@ -1418,7 +1426,8 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 232,
@@ -1432,7 +1441,8 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 233,
@@ -1446,7 +1456,8 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 234,
@@ -1460,7 +1471,8 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 235,
@@ -1474,7 +1486,8 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 236,
@@ -1531,7 +1544,8 @@
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
    "detail_withheld": "exploitable security detail withheld, sent to the seller",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 240,
@@ -1546,7 +1560,8 @@
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
    "detail_withheld": "exploitable security detail withheld, sent to the seller",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 241,
@@ -1561,7 +1576,8 @@
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
    "detail_withheld": "exploitable security detail withheld, sent to the seller",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 242,
@@ -1575,7 +1591,8 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 243,
@@ -1589,7 +1606,8 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 244,
@@ -1603,7 +1621,8 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 245,
@@ -1617,7 +1636,8 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-11-26",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 246,
@@ -1631,7 +1651,8 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-12-26",
-   "under_appeal": false
+   "under_appeal": false,
+   "demo": true
   },
   {
    "id": 247,

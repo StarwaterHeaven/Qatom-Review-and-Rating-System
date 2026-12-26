@@ -18,8 +18,15 @@ if doc.get("human_approval_status") != "Approved":
     sys.exit("refusing to build a public page from a sweep that is not Approved")
 
 KEEP = ["id", "name", "seller", "score", "grade", "summary", "stage", "stage_url", "rubric_version",
-        "rubric_url", "score_taken", "disclosure", "grade_cap", "detail_withheld", "under_appeal"]
+        "rubric_url", "score_taken", "disclosure", "grade_cap", "detail_withheld", "under_appeal", "demo"]
+# Stores built by Qatom as working demonstrations. They are not partners and carry no partner
+# disclosure; the page marks them so a buyer can tell a demo from an outside store.
+DEMO_STORES = {"Qatom Demo", "Qatom Logistics Demo", "Sandsphere Demo", "Sandsphere Tire (Demo)",
+               "Agentic dealer (demo)"}
 items = [{k: i[k] for k in KEEP if k in i} for i in doc["items"]]
+for _i in items:
+    if (_i.get("seller") or "") in DEMO_STORES:
+        _i["demo"] = True
 meta = {k: doc.get(k) for k in ("rubric_version", "sweep_date", "stage", "items_scored", "distribution")}
 data = json.dumps({"meta": meta, "items": items}, ensure_ascii=False).replace("</", "<\\/")
 
@@ -267,6 +274,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
     var parts=rows.map(function(i){
       var tags=[];
       if(i.disclosure) tags.push('<span class="tag tag--note">'+esc(i.disclosure)+'</span>');
+      if(i.demo) tags.push('<span class="tag">Qatom-built demo</span>');
       if(i.grade_cap) tags.push('<span class="tag">Grade capped at B: functional defect seen in a live call</span>');
       if(i.detail_withheld) tags.push('<span class="tag">Security detail sent to the seller, not published</span>');
       if(i.under_appeal) tags.push('<span class="tag">Under appeal</span>');

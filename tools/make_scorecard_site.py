@@ -113,6 +113,11 @@ def worksheet(r):
             "checks": checks, "guide_checks": guide}
 
 items = []
+# Stores built by Qatom as working demonstrations. They are not partners and carry no partner
+# disclosure; the page marks them so a buyer can tell a demo from an outside store.
+DEMO_STORES = {"Qatom Demo", "Qatom Logistics Demo", "Sandsphere Demo", "Sandsphere Tire (Demo)",
+               "Agentic dealer (demo)"}
+
 for r in doc["items"]:
     rec = dict(r)
     rec["worksheet"] = worksheet(r)
@@ -120,6 +125,8 @@ for r in doc["items"]:
     rec["rerun"] = {"result": "match", "scorer": "tools/score_stage1.py", "scorer_sha256": scorer_sha, **p,
                     "command": f"python3 tools/score_stage1.py {p['inputs']['catalog']} {p['inputs']['judgments']} out --delta"}
     rec["page"] = f"{BASE}/item/{r['id']}"
+    if (rec.get("seller") or "") in DEMO_STORES:
+        rec["demo"] = True
     rec["badge"] = f"{BASE}/badge/{r['id']}.svg"
     items.append(rec)
 
@@ -154,7 +161,7 @@ write("scorecard.json", json.dumps({"source": "Qatom Scorecard (beta), published
       "how_each_score_is_made": f"{REPO}/blob/main/rubric/rubric-v{doc['rubric_version']}.md", "disclaimer": DISCLAIMER,
       **meta, "human_approval_status": "Approved", "items": items}, indent=1, ensure_ascii=False) + "\n")
 KEEP = ["id", "name", "seller", "score", "grade", "summary", "stage", "stage_url", "rubric_version", "rubric_url",
-        "score_taken", "disclosure", "grade_cap", "detail_withheld", "under_appeal"]
+        "score_taken", "disclosure", "grade_cap", "detail_withheld", "under_appeal", "demo"]
 write("ratings.json", json.dumps({"source": "Qatom Scorecard (beta), published by Team Kepler", "page": BASE,
       "rubric": f"{REPO}/blob/main/{doc['rubric']}", "appeals": f"{REPO}/blob/main/policy/appeals.md",
       "human_approval_status": "Approved", "approved_on": doc.get("approved_on"),
@@ -317,6 +324,7 @@ script = r"""<script>
     if(!rows.length){L.innerHTML='<div class="empty">No items match. Clear the search or pick another grade.</div>';return;}
     var parts=rows.map(function(i){var tags=[];
       if(i.disclosure)tags.push('<span class="tag tag--note">'+esc(i.disclosure)+'</span>');
+      if(i.demo)tags.push('<span class="tag">Qatom-built demo</span>');
       if(i.grade_cap)tags.push('<span class="tag">Grade held at B: a live call found a problem</span>');
       if(i.detail_withheld)tags.push('<span class="tag">Security detail sent to the seller</span>');
       if(i.under_appeal)tags.push('<span class="tag">Re-score requested</span>');
@@ -334,6 +342,7 @@ for i in items:
     ws = i["worksheet"]
     tags = []
     if i.get("disclosure"): tags.append(f'<span class="tag tag--note">{esc(i["disclosure"])}</span>')
+    if i.get("demo"): tags.append('<span class="tag">Qatom-built demo</span>')
     if i.get("grade_cap"): tags.append('<span class="tag">Grade held at B: a live call found a problem</span>')
     if i.get("detail_withheld"): tags.append('<span class="tag">Security detail sent to the seller</span>')
     if i.get("under_appeal"): tags.append('<span class="tag">Re-score requested</span>')
