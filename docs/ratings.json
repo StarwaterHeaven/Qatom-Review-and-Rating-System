@@ -8,10 +8,10 @@
  "rubric_version": "2.5",
  "sweep_date": "2026-12-26",
  "stage": 1,
- "items_scored": 120,
+ "items_scored": 121,
  "distribution": {
   "A": 36,
-  "B": 25,
+  "B": 26,
   "C": 36,
   "D": 22,
   "F": 1
@@ -283,7 +283,7 @@
   {
    "id": 41,
    "name": "Profit margin and markup",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -297,7 +297,7 @@
   {
    "id": 42,
    "name": "Hourly wage to salary",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -311,7 +311,7 @@
   {
    "id": 43,
    "name": "Dog age in human years",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -325,7 +325,7 @@
   {
    "id": 44,
    "name": "Right triangle solver",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -339,7 +339,7 @@
   {
    "id": 45,
    "name": "Declining-balance depreciation",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -353,7 +353,7 @@
   {
    "id": 46,
    "name": "Running pace",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -367,7 +367,7 @@
   {
    "id": 47,
    "name": "Present value of a future amount",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Finance calculation with no not-advice line.",
@@ -381,7 +381,7 @@
   {
    "id": 48,
    "name": "Appliance electricity cost",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -395,7 +395,7 @@
   {
    "id": 49,
    "name": "Loan payment",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Finance calculation with no not-advice line.",
@@ -409,7 +409,7 @@
   {
    "id": 50,
    "name": "Price for a target margin",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -423,7 +423,7 @@
   {
    "id": 51,
    "name": "Effective annual rate",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Finance calculation with no not-advice line.",
@@ -437,7 +437,7 @@
   {
    "id": 52,
    "name": "Inflation-adjusted cost",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Finance calculation with no not-advice line.",
@@ -451,7 +451,7 @@
   {
    "id": 53,
    "name": "Doubling time",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Finance calculation with no not-advice line.",
@@ -465,7 +465,7 @@
   {
    "id": 54,
    "name": "Credit card payoff time",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Finance calculation with no not-advice line.",
@@ -479,7 +479,7 @@
   {
    "id": 55,
    "name": "Solar payback period",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -493,7 +493,7 @@
   {
    "id": 56,
    "name": "Home affordability",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Finance calculation with no not-advice line.",
@@ -507,7 +507,7 @@
   {
    "id": 57,
    "name": "Simple interest",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Finance calculation with no not-advice line.",
@@ -521,7 +521,7 @@
   {
    "id": 58,
    "name": "Concrete for a slab",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -535,7 +535,7 @@
   {
    "id": 59,
    "name": "Quadratic equation roots",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -549,7 +549,7 @@
   {
    "id": 60,
    "name": "Unit price comparison",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -563,7 +563,7 @@
   {
    "id": 61,
    "name": "Tip and bill split",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -577,7 +577,7 @@
   {
    "id": 62,
    "name": "Compound annual growth rate",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Finance calculation with no not-advice line.",
@@ -591,7 +591,7 @@
   {
    "id": 63,
    "name": "Straight-line depreciation",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -605,7 +605,7 @@
   {
    "id": 64,
    "name": "Circle and sphere measurements",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -619,7 +619,7 @@
   {
    "id": 65,
    "name": "Savings growth with monthly deposits",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Finance calculation with no not-advice line.",
@@ -633,7 +633,7 @@
   {
    "id": 66,
    "name": "Sales tax",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -647,7 +647,7 @@
   {
    "id": 67,
    "name": "Paint needed for a room",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -661,7 +661,7 @@
   {
    "id": 68,
    "name": "Percent change",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -675,7 +675,7 @@
   {
    "id": 69,
    "name": "Temperature conversion",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -689,7 +689,7 @@
   {
    "id": 70,
    "name": "Trip fuel cost",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -703,7 +703,7 @@
   {
    "id": 71,
    "name": "Body fat estimate (US Navy method)",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Health calculation with no not-advice line.",
@@ -717,7 +717,7 @@
   {
    "id": 72,
    "name": "Net present value over five years",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Finance calculation with no not-advice line.",
@@ -731,7 +731,7 @@
   {
    "id": 73,
    "name": "Break-even point",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -745,7 +745,7 @@
   {
    "id": 74,
    "name": "Daily calorie needs",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Health calculation with no not-advice line.",
@@ -759,7 +759,7 @@
   {
    "id": 75,
    "name": "Final exam score needed",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 63,
    "grade": "C",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction.",
@@ -773,7 +773,7 @@
   {
    "id": 76,
    "name": "Body mass index",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Health calculation with no not-advice line.",
@@ -787,7 +787,7 @@
   {
    "id": 77,
    "name": "Monthly saving for a goal",
-   "seller": null,
+   "seller": "ClearGlasses",
    "score": 54,
    "grade": "D",
    "summary": "Clear one-calculation listing with documented inputs, defaults and named outputs. Seller shows 'None'. Schema carries an internal 'result_ref' field with an embedded instruction. Finance calculation with no not-advice line.",
@@ -1645,6 +1645,21 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-12-26",
+   "under_appeal": false
+  },
+  {
+   "id": 265,
+   "name": "FaithScreen: Screen a company",
+   "seller": "Faith Screen",
+   "score": 79,
+   "grade": "B",
+   "summary": "Strong, disclosure-minded listing: verdict types, evidence-cited flags with source and as-of date, 'insufficient_evidence is not a pass', live SEC EDGAR, free methodology page, not-advice line. Store has no free check, feedback item or llms.txt.",
+   "stage": 1,
+   "stage_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md#5-stages",
+   "rubric_version": "2.5",
+   "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
+   "score_taken": "2026-12-26",
+   "disclosure": "Disclosure: Faith Screen is a Qatom partner.",
    "under_appeal": false
   },
   {
