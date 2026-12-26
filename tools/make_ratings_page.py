@@ -157,7 +157,11 @@ footer{border-top:1px solid var(--line);padding-block:24px 40px;font:400 13px/1.
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 @media (prefers-reduced-motion:no-preference){.chip{transition:background .15s,color .15s,border-color .15s}}
 .store{margin:0 0 22px}
-.store-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding:14px 0 10px;cursor:pointer;list-style:none}
+.store:last-child{margin-bottom:0}
+/* The list is a rounded card and each store sits inside it. The store header must share the item
+   rows' 20px gutter or its title reads flush against the card edge, 20px left of the item text. */
+.store-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding:16px 20px 12px;cursor:pointer;list-style:none}
+.store:first-child > .store-head{border-top:0;padding-top:20px}
 .store-head::-webkit-details-marker{display:none}
 .store-id{display:flex;flex-direction:column;gap:3px}
 .store-head h3{margin:0;font-size:1.05rem;letter-spacing:.01em}
@@ -166,7 +170,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 .gchip{font:500 12px/1 var(--f-mono);border:1px solid var(--line);border-radius:999px;padding:4px 8px;color:var(--muted)}
 .store summary::after{content:"Show items";font:400 12px/1 var(--f-mono);color:var(--muted)}
 .store[open] summary::after{content:"Hide items"}
-.store-items{padding:2px 0 6px}
+.store-items{padding:0 0 8px}
 </style>
 <header class="hero">
   <div class="wrap">

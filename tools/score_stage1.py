@@ -46,9 +46,15 @@ NUMERIC = {"number", "integer"}
 # "Disclosure: <Seller Name> is a Qatom partner." Arm's-length sellers, commercial customers
 # included, carry nothing.
 PARTNERS = {
+    # Every account that carries a "Qatom partner" disclosure on the published scorecard, plus the
+    # ones named in the review practice but not currently on the page. Derived from the disclosures
+    # actually published (docs/ratings.json) rather than maintained by hand: Commission Rail,
+    # ClearGlasses, Faith Screen, Torque's Tools and Qatom Market Newsroom were all being disclosed
+    # per record because this list had gone stale.
     "Centaur League Game Studios", "Qatom Demo", "Qatom Logistics Demo", "Dobox",
     "Kepler Market Services", "Kepler Market Services on Qatom", "Secure Secrets Exchange",
-    "Matthew Mihok",
+    "Matthew Mihok", "Commission Rail (Demo)", "ClearGlasses", "Faith Screen",
+    "Torque's Tools", "Qatom Market Newsroom",
 }
 def partner_note(name):
     return f"Disclosure: {name} is a Qatom partner."
