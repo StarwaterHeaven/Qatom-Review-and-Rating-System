@@ -8,11 +8,11 @@
  "rubric_version": "2.5",
  "sweep_date": "2026-12-29",
  "stage": 1,
- "items_scored": 160,
+ "items_scored": 162,
  "distribution": {
   "A": 40,
   "B": 43,
-  "C": 33,
+  "C": 35,
   "D": 37,
   "F": 7
  },
@@ -2200,6 +2200,34 @@
    "rubric_version": "2.5",
    "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
    "score_taken": "2026-12-26",
+   "under_appeal": false
+  },
+  {
+   "id": 306,
+   "name": "TinyAgent Automation Run - real TinyFish service (live demo)",
+   "seller": null,
+   "score": 61,
+   "grade": "C",
+   "summary": "Re-scored 2026-12-25 with the repo's canonical scorer (rubric 2.5, stage 1, no payment; replaces the 23 Dec hand rating of B 71). One real TinyFish TinyAgent automation run on a live page with a natural-language goal, sold per call at 0.016. The listing says what the service does and that a structured result comes back, but not what the result contains, and the flat per-call price over an open-ended multi-step goal is an ambiguity a buyer would trip on. Unbounded free-text inputs (url, goal) on a paid item. The Dobox store carries no llms.txt pointer, no free feedback item and no brand-prefixed naming. Live demo status is disclosed on the listing. Disclosure: Dobox is a Qatom partner.",
+   "stage": 1,
+   "stage_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md#5-stages",
+   "rubric_version": "2.5",
+   "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
+   "score_taken": "2026-12-25",
+   "under_appeal": false
+  },
+  {
+   "id": 307,
+   "name": "TinyMonitor Page Check - real TinyFish service (live demo)",
+   "seller": null,
+   "score": 67,
+   "grade": "C",
+   "summary": "Re-scored 2026-12-25 with the repo's canonical scorer (rubric 2.5, stage 1, no payment; replaces the 23 Dec hand rating of B 74). One real TinyFish TinyMonitor page check at 0.005 per call: creates a live monitor, captures the baseline, runs an immediate re-check, reports changed or unchanged with evidence, then cleans up. Honest and complete about the flow, and the per-call price cleanly matches a per-check unit. 'Evidence' in the change report is not defined, and the inputs are unbounded free text on a paid item. The Dobox store carries no llms.txt pointer, no free feedback item and no brand-prefixed naming. Live demo status is disclosed on the listing. Disclosure: Dobox is a Qatom partner.",
+   "stage": 1,
+   "stage_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md#5-stages",
+   "rubric_version": "2.5",
+   "rubric_url": "https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/rubric/rubric-v2.5.md",
+   "score_taken": "2026-12-25",
    "under_appeal": false
   },
   {
