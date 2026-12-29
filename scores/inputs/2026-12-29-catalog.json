@@ -5189,7 +5189,7 @@
   },
   {
    "id": 310,
-   "name": "TinySearch - Web Search",
+   "name": "TinyFish: Web Search",
    "description": "Fresh, ranked results from a live web search, returned as structured JSON with snippets, URLs and dates - never cached. Optional inputs: location (bias results to a place), language (result language), domain_type (restrict to a type of domain). Free check first: the free store status item. All items and inputs: https://tinyfish-on-qatom-store.hassan-khan-cd6.workers.dev/llms.txt",
    "price": 0.005,
    "private": false,
@@ -5205,24 +5205,28 @@
       "description": "What to search the live web for"
      },
      "language": {
-      "type": "string"
+      "type": "string",
+      "description": "Result language"
      },
      "location": {
-      "type": "string"
+      "type": "string",
+      "description": "Location bias for results"
      },
      "domain_type": {
-      "type": "string"
+      "type": "string",
+      "description": "Restrict results to a domain type"
      }
-    }
+    },
+    "additionalProperties": false
    },
    "seller": "TinyFish Pilot Store",
    "created_at": "2026-12-28T15:26:58.512Z",
    "tool": true,
-   "tool_name": "tinysearch_web_search"
+   "tool_name": "tinyfish_web_search"
   },
   {
    "id": 311,
-   "name": "TinyFetch - Page to Clean Data",
+   "name": "TinyFish: Page to Clean Data",
    "description": "Any URL rendered in a real browser (JavaScript executed, bot walls handled) and returned as clean, token-efficient data for agents. Inputs: url (required); format optional: markdown (default), html or json. Free check first: the free store status item. All items and inputs: https://tinyfish-on-qatom-store.hassan-khan-cd6.workers.dev/llms.txt",
    "price": 0.001,
    "private": false,
@@ -5243,23 +5247,25 @@
        "html",
        "json"
       ],
-      "type": "string"
+      "type": "string",
+      "description": "Clean output format: markdown, html or json (default markdown)"
      },
      "purpose": {
       "type": "string",
-      "description": "Why the page is being fetched"
+      "description": "Why the page is being fetched (used by the extraction engine)"
      }
-    }
+    },
+    "additionalProperties": false
    },
    "seller": "TinyFish Pilot Store",
    "created_at": "2026-12-28T15:27:01.930Z",
    "tool": true,
-   "tool_name": "tinyfetch_page_to_clean_data"
+   "tool_name": "tinyfish_page_to_clean_data"
   },
   {
    "id": 312,
-   "name": "TinyAgent - Automation Run (up to 5 steps)",
-   "description": "A real browser agent navigates a starting page and completes a plain-English goal - up to 5 steps, about 2 minutes - and returns the structured result. Example goal: 'Find the Events page and list the next three events with dates.' Inputs: url and goal (both required). Free check first: the free store status item. All items and inputs: https://tinyfish-on-qatom-store.hassan-khan-cd6.workers.dev/llms.txt",
+   "name": "TinyFish: Automation Run (up to 5 steps)",
+   "description": "A real browser agent navigates a starting page and completes a plain-English goal - up to 5 steps, about 2 minutes - and returns the structured result. Example goal: 'Find the Events page and list the next three events with dates.' Inputs: url and goal (both required). Free check first: the free store status item. All items and inputs: https://tinyfish-on-qatom-store.hassan-khan-cd6.workers.dev/llms.txt Price is per run: 0.080 USD-TDN covers the entire run - up to 5 steps within 120 seconds, whatever the step count. The agent browses the starting page and follows links toward the stated goal; it does not enter payment details, submit purchases, or act on any account on your behalf.",
    "price": 0.08,
    "private": false,
    "method": "POST",
@@ -5278,16 +5284,17 @@
       "type": "string",
       "description": "What to accomplish, in plain English"
      }
-    }
+    },
+    "additionalProperties": false
    },
    "seller": "TinyFish Pilot Store",
    "created_at": "2026-12-28T15:27:05.400Z",
    "tool": true,
-   "tool_name": "tinyagent_automation_run_up_to_5_steps"
+   "tool_name": "tinyfish_automation_run_up_to_5_steps"
   },
   {
    "id": 313,
-   "name": "TinyMonitor - Page Check",
+   "name": "TinyFish: Page Check",
    "description": "A one-shot check of any page with evidence: captures a baseline, re-checks immediately, reports changed or unchanged with content hashes - audit-grade proof for compliance, finance or procurement. Inputs: url (required); purpose optional (what change matters to you). Free check first: the free store status item. All items and inputs: https://tinyfish-on-qatom-store.hassan-khan-cd6.workers.dev/llms.txt",
    "price": 0.005,
    "private": false,
@@ -5306,17 +5313,18 @@
       "type": "string",
       "description": "What change matters to you"
      }
-    }
+    },
+    "additionalProperties": false
    },
    "seller": "TinyFish Pilot Store",
    "created_at": "2026-12-28T15:27:11.080Z",
    "tool": true,
-   "tool_name": "tinymonitor_page_check"
+   "tool_name": "tinyfish_page_check"
   },
   {
    "id": 314,
-   "name": "TinyFish Starter Bundle - $5 credits",
-   "description": "$5 of USD-TDN credits delivered straight to the Qatom wallet for the email you give. If the email is new to Qatom, a wallet is provisioned automatically - one purchase and your agent can spend on any TinyFish item. Input: buyer_email (required). Free check first: the free store status item. All items and inputs: https://tinyfish-on-qatom-store.hassan-khan-cd6.workers.dev/llms.txt",
+   "name": "TinyFish: Starter Bundle - $5 credits",
+   "description": "$5 of USD-TDN credits delivered straight to the Qatom wallet for the email you give. If the email is new to Qatom, a wallet is provisioned automatically - one purchase and your agent can spend on any TinyFish item. Input: buyer_email (required). Free check first: the free store status item. All items and inputs: https://tinyfish-on-qatom-store.hassan-khan-cd6.workers.dev/llms.txt buyer_email is used once - to deliver the $5 USD-TDN credit straight to that email's Qatom wallet (a new email gets a wallet provisioned automatically). It appears only in the store's delivery receipt, is never shared, and is not used for marketing.",
    "price": 5,
    "private": false,
    "method": "POST",
@@ -5328,10 +5336,10 @@
     "properties": {
      "buyer_email": {
       "type": "string",
-      "format": "email",
       "description": "The email to deliver your $5 credits to (your Qatom account email, or any email you own)"
      }
-    }
+    },
+    "additionalProperties": false
    },
    "seller": "TinyFish Pilot Store",
    "created_at": "2026-12-28T16:50:39.490Z",
@@ -5340,8 +5348,8 @@
   },
   {
    "id": 315,
-   "name": "TinyFish Store Status (free check)",
-   "description": "Free check: is the TinyFish Pilot Store up, what does it sell, and what inputs does each item take? Takes no inputs. Answers with the live catalog (names, prices, inputs) and next steps. All items and inputs: https://tinyfish-on-qatom-store.hassan-khan-cd6.workers.dev/llms.txt",
+   "name": "TinyFish: Store Status (free check)",
+   "description": "Free check: is the TinyFish Pilot Store up, what does it sell, and what inputs does each item take? Answers with the live catalog (names, prices, inputs) and next steps, and takes no inputs. Why per-call TinyFish beats letting your agent browse the web directly: browsing costs your agent minutes of its own tokens on rendering, retries and bot walls, and gives a vibe instead of evidence. TinyFish does the web I/O on a purpose-built rail and returns fresh, structured answers in one receipted call for fractions of a cent - and every call settles in under a second with a receipt anyone can verify. Example: point TinyAgent at a site with the goal 'find the Events page and list the next three events with dates' and get the structured answer in one $0.08 run, instead of your agent burning tokens navigating there itself. All items and inputs: https://tinyfish-on-qatom-store.hassan-khan-cd6.workers.dev/llms.txt",
    "price": 0,
    "private": false,
    "method": "GET",
@@ -5357,7 +5365,7 @@
   },
   {
    "id": 316,
-   "name": "TinyFish Store Feedback",
+   "name": "TinyFish: Store Feedback (free)",
    "description": "Free: tell the store anything - a problem, a refund request (quote the transaction id from your receipt), or an idea. Read daily; replies go to the email you give. Inputs: message (required, 3 to 2000 characters); from_email and subject_ref optional. All items and inputs: https://tinyfish-on-qatom-store.hassan-khan-cd6.workers.dev/llms.txt",
    "price": 0,
    "private": false,
@@ -5388,7 +5396,7 @@
    "seller": "TinyFish Pilot Store",
    "created_at": "2026-12-29T16:26:25.530Z",
    "tool": true,
-   "tool_name": "tinyfish_store_feedback"
+   "tool_name": "tinyfish_store_feedback_free"
   }
  ]
 }
