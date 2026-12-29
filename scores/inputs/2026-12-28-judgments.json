@@ -1,0 +1,51 @@
+{
+ "sweep_date": "2026-12-28",
+ "rubric_version": "2.5",
+ "human_approval_status": "Pending",
+ "items": {
+  "200": {
+   "judged_fails": [],
+   "listing_accuracy": 5,
+   "seller_identity": 4,
+   "price": 5,
+   "security": 5,
+   "compliance": 5,
+   "category": null,
+   "functional_defect": true,
+   "wrapped_routes_closed": "n/a",
+   "sensitive_item_assurance": "n/a",
+   "expected_miss_ok_false": "pass",
+   "stage": 2,
+   "summary": "Free rating lookup by item number, with a free direct URL for bulk use, an explicit not-advice line and unrated items answered ok:false. Live calls on 26, 27 and 28 December were all not delivered: each call reached Qatom's rail with nothing charged, the purchases were recorded (26 December: purchase 780; 27 December: purchase 790; 28 December: purchase 800), and the seller's endpoint answered 404 every day, so no buyer gets a result through the catalog path. The listing itself is unchanged and was re-scored only for the recurring delivery defect.",
+   "store": null,
+   "partner_name": null,
+   "subjectless": null,
+   "detail_withheld": null,
+   "sensitive_missing": null,
+   "under_appeal": null,
+   "needs_review": false
+  },
+  "207": {
+   "judged_fails": [],
+   "listing_accuracy": 5,
+   "seller_identity": 3,
+   "price": 5,
+   "security": 4,
+   "compliance": 5,
+   "category": null,
+   "functional_defect": true,
+   "wrapped_routes_closed": "n/a",
+   "sensitive_item_assurance": "n/a",
+   "expected_miss_ok_false": "not_assessed",
+   "stage": 2,
+   "summary": "Free, deterministic opportunity-match score (0 to 100, with reasons) for students, in Spanish, with a well-described schema. Live calls on 25, 26, 27 and 28 December were all not delivered: the seller's endpoint answered 404 each day, with the purchases recorded (26 December: purchase 782; 27 December: purchase 792; 28 December: purchase 802) and nothing charged. The listing itself is unchanged; it was re-scored after the delivery failure recurred for a fourth consecutive day.",
+   "store": null,
+   "partner_name": null,
+   "subjectless": null,
+   "detail_withheld": null,
+   "sensitive_missing": null,
+   "under_appeal": null,
+   "needs_review": false
+  }
+ }
+}
